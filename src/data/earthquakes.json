@@ -1,6 +1,62 @@
 {
   "earthquakes": [
     {
+      "id": 115082,
+      "time": "2026-12-02T12:32:19+08:00",
+      "magnitude": 4.5,
+      "depth": 15.9,
+      "location": "宜蘭縣政府南南東方  38.8  公里 (位於臺灣東部海域)",
+      "lon": 121.9,
+      "lat": 24.4,
+      "counties": [
+        {
+          "countyId": "10002",
+          "intensity": 4
+        },
+        {
+          "countyId": "10015",
+          "intensity": 3
+        },
+        {
+          "countyId": "68000",
+          "intensity": 2
+        },
+        {
+          "countyId": "63000",
+          "intensity": 2
+        },
+        {
+          "countyId": "65000",
+          "intensity": 2
+        },
+        {
+          "countyId": "66000",
+          "intensity": 1
+        },
+        {
+          "countyId": "10008",
+          "intensity": 1
+        },
+        {
+          "countyId": "10017",
+          "intensity": 1
+        },
+        {
+          "countyId": "10004",
+          "intensity": 1
+        },
+        {
+          "countyId": "10002",
+          "intensity": 4
+        },
+        {
+          "countyId": "10015",
+          "intensity": 3
+        }
+      ],
+      "reportUrl": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026082"
+    },
+    {
       "id": 115081,
       "time": "2026-11-25T16:47:17+08:00",
       "magnitude": 5.5,
